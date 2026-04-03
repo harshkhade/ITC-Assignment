@@ -1,0 +1,202 @@
+body {
+    /* background-image: url("/Images/background.png");
+    background-size: cover; */
+    background-color: #0B0E14;
+    font-family: 'JetBrains Mono', monospace;
+}
+
+header {
+    display: flex;
+    justify-content:center;
+
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+
+
+    background-color: #0B0E14;
+
+    .header{
+        margin: 30px 20px;
+        /* border: 2px solid black; */
+        text-decoration: none;
+        font-size:x-large;
+        font-weight:bold;
+        color: gray;
+    }
+    
+    #logo {
+        margin-top: 16px;
+        margin-right: 20px;
+        margin-left: 20px;
+    }
+
+    /* #home{
+        margin: 35px 20px;
+        text-decoration: none;
+        font-family: monospace;
+        font-size:x-large;
+    }
+
+    #events{
+        margin: 35px 20px;
+        text-decoration: none;
+        font-family: monospace;
+        font-size:x-large;
+    }
+
+    #team{
+        margin: 35px 20px;
+        text-decoration: none;
+        font-family: monospace;
+        font-size:x-large;
+    }
+
+    #about{
+        margin: 35px 20px;
+        text-decoration: none;
+        font-family: monospace;
+        font-size:x-large;
+    }
+
+    #contact{
+        margin: 35px 20px;
+        text-decoration: none;
+        font-family: monospace;
+        font-size:x-large;
+    } */
+
+/* I commented out the above part because I used class instead of id which saved many lines of my code. I still kept the commented part for my reference */
+}
+
+main {
+    text-align: center;
+    margin-top: 200px;
+
+    #welcome {
+        color: gray;
+        font-size: 170%;
+        position: relative;
+        top: 50px;
+    }
+
+    h1 {
+        color: rgb(102, 230, 255);
+        font-size:500%;
+    }
+
+    #heartbeat {
+        color: gray;
+        font-size: 160%;
+        position: relative;
+        bottom: 40px;
+    }
+
+    #eventbutton {
+        text-decoration: none;
+        font-size: 160%;
+        position: relative;
+        bottom: 30px;
+        padding: 10px 10px 10px 10px;
+        color: rgb(0, 0, 0);
+        font-weight: bolder;
+        background-color: rgb(102, 230, 255);
+        border-radius: 12px;
+    }
+
+    p {
+        color: rgb(255, 255, 255);
+    }
+
+    h2 {
+        color: rgb(255, 255, 255);
+    }
+
+    #aboutshorthead {
+        position: relative;
+        top: 40px;
+        text-decoration: underline;
+        color: rgb(102, 230, 255);
+    }
+
+    #aboutshort {
+        font-size: 120%;
+        position: relative;
+        top: 40px;
+    }
+
+    #purposehead{
+        position: relative;
+        top: 70px;
+        text-decoration: underline;
+        color: rgb(102, 230, 255);
+    }
+
+    #purpose {
+        font-size: 120%;
+        position: relative;
+        top: 70px;
+    }
+
+    #workreport {
+        position: relative;
+        top: 100px;
+        text-decoration: underline;
+        color: rgb(102, 230, 255);
+    }
+
+    #workreport1, #workreport2, #workreport3 {
+        position: relative;
+        top: 120px;
+        text-decoration: none;
+        font-size: larger;
+        padding: 10px 10px 10px 10px;
+        color: rgb(0, 0, 0);
+        font-weight: bold;
+        background-color: rgb(102, 230, 255);
+        border-radius: 12px;
+    }
+
+
+}
+
+footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    background-color: #0B0E14;
+
+    .footer{
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+
+    /* #mail{
+        margin-left: 30px;
+        margin-right: 20px;
+    }
+
+    #call{
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    #facebook{
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    #instagram{
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    #twitter{
+        margin-left: 20px;
+        margin-right: 30px;
+    } */
+  
+}
+
